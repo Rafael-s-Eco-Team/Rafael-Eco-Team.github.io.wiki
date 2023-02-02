@@ -1,0 +1,3 @@
+# Welcome to Rafael’s Eco Team!
+
+Rafael’s Eco Team is a project for a challenge known as YES’s (Young Entrepreneurs Scotland) Circular Economy Challenge, in which we need to make a local business in which it is as sustainable and investable as possible! This project uses a concept in which we use wasted clothing (or really anything that contains cellulose) and use it for science experiments, sometimes giving a good result!
